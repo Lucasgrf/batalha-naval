@@ -6,8 +6,11 @@
 ![React](https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![SQLite](https://img.shields.io/badge/SQLite-Sequelize%206-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?style=flat-square&logo=docker&logoColor=white)
+[![Render](https://img.shields.io/badge/Live%20Demo-Render-46E3B7?style=flat-square&logo=render&logoColor=black)](https://batalha-naval-rytz.onrender.com)
 
 Aplicação full-stack multiplayer de **Batalha Naval** em tempo real, desenvolvida com **Node.js + Express 5**, **Sequelize 6 + SQLite**, **Socket.IO 4** e **React 18 + Vite**.
+
+🌐 **Demo ao vivo:** [https://batalha-naval-rytz.onrender.com](https://batalha-naval-rytz.onrender.com)
 
 ---
 
@@ -125,6 +128,8 @@ docker compose up -d --build
 ---
 
 ## ☁️ Deploy no Render
+
+🌐 **Aplicação em produção:** [https://batalha-naval-rytz.onrender.com](https://batalha-naval-rytz.onrender.com)
 
 O projeto está preparado para deploy no **Render** como Web Service (via `Dockerfile` ou ambiente Node nativo):
 
