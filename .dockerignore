@@ -1,0 +1,11 @@
+.git
+.git*
+node_modules
+.env
+.env*
+tests
+docs
+coverage
+database.sqlite
+frontend/node_modules
+frontend/dist
