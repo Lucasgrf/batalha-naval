@@ -1,0 +1,10 @@
+# Dependencies
+node_modules/
+
+# Databases
+*.sqlite
+
+# Environment Variables
+.env*
+!.env.example
+coverage/
